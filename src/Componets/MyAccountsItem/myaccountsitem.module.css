@@ -1,0 +1,36 @@
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.details {
+  color: var(--neutral-text);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 15px;
+  line-height: 120%;
+  font-weight: 500;
+
+}
+
+.details p {
+  font-weight: 700;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.balance {
+  color: var(--neutral-text);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.balance :first-child {
+  font-weight: 700;
+}

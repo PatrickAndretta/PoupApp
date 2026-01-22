@@ -1,0 +1,7 @@
+.dailybudget {
+  font-size: 39px;
+  font-weight: 700;
+  color: var(--primary-highlight);
+  text-align: center;
+  line-height: 125%;
+}
