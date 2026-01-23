@@ -2,13 +2,14 @@
 .container {
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
+  align-items: center;
 }
 
 .details {
   color: var(--neutral-text);
   display: flex;
   flex-direction: column;
+  justify-content: center;
   gap: 8px;
   font-size: 15px;
   line-height: 120%;
